@@ -96,13 +96,13 @@ Ghost does not use saturated hues. Instead, every semantic role gets a **tonal b
 
 | Role | Token | Color |
 |---|---|---|
-| Wikilinks / backlinks | `yamlink.link` | ![#f5f7fa](https://place-hold.it/15/f5f7fa/f5f7fa?text=+) `#f5f7fa` (near-white — the single bright signal) |
-| Frontmatter / YAML keys | `yamlink.schema.key` | ![#956F81](https://place-hold.it/15/956F81/956F81?text=+) `#956F81` (Pink tonal) |
-| Identity / types / functions | `yamlink.id` | ![#898192](https://place-hold.it/15/898192/898192?text=+) `#898192` (Lavender tonal) |
-| Keywords / `!view` blocks | `yamlink.view.block` | ![#908374](https://place-hold.it/15/908374/908374?text=+) `#908374` (Amber tonal) |
-| CSS props / inline code / tags | `yamlink.tag` | ![#748B88](https://place-hold.it/15/748B88/748B88?text=+) `#748B88` (Teal tonal) |
-| Date fields | `yamlink.date` | ![#957B74](https://place-hold.it/15/957B74/957B74?text=+) `#957B74` (Orange tonal) |
-| Body text / prose | — | ![#7a7a7a](https://place-hold.it/15/7a7a7a/7a7a7a?text=+) `#7a7a7a` |
+| Wikilinks / backlinks | `yamlink.link` | ![f5f7fa](https://img.shields.io/badge/-%23f5f7fa-f5f7fa) `#f5f7fa` (near-white — the single bright signal) |
+| Frontmatter / YAML keys | `yamlink.schema.key` | ![956F81](https://img.shields.io/badge/-%23956F81-956F81) `#956F81` (Pink tonal) |
+| Identity / types / functions | `yamlink.id` | ![898192](https://img.shields.io/badge/-%23898192-898192) `#898192` (Lavender tonal) |
+| Keywords / `!view` blocks | `yamlink.view.block` | ![908374](https://img.shields.io/badge/-%23908374-908374) `#908374` (Amber tonal) |
+| CSS props / inline code / tags | `yamlink.tag` | ![748B88](https://img.shields.io/badge/-%23748B88-748B88) `#748B88` (Teal tonal) |
+| Date fields | `yamlink.date` | ![957B74](https://img.shields.io/badge/-%23957B74-957B74) `#957B74` (Orange tonal) |
+| Body text / prose | — | ![7a7a7a](https://img.shields.io/badge/-%237a7a7a-7a7a7a) `#7a7a7a` |
 
 ---
 
