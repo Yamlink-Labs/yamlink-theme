@@ -1,0 +1,90 @@
+{
+  "name": "yamlink-theme",
+  "displayName": "Yamlink Theme Family",
+  "description": "VS Code color theme family for Yamlink — dark and light variants built for linked notes, wikilinks, frontmatter, and knowledge-graph workflows. Night, Ghost, and Dawn. Serious syntax highlighting for everyday development too.",
+  "version": "0.0.1",
+  "publisher": "yamlink",
+  "author": {
+    "name": "Yamlink Labs",
+    "url": "https://github.com/Yamlink-Labs"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Yamlink-Labs/yamlink-theme"
+  },
+  "bugs": {
+    "url": "https://github.com/Yamlink-Labs/yamlink-theme/issues"
+  },
+  "homepage": "https://github.com/Yamlink-Labs/yamlink-theme#readme",
+  "icon": "media/icon.png",
+  "galleryBanner": {
+    "color": "#111827",
+    "theme": "dark"
+  },
+  "keywords": [
+    "yamlink",
+    "color theme",
+    "syntax highlighting",
+    "dark theme",
+    "light theme",
+    "dark",
+    "wikilinks",
+    "backlinks",
+    "linked notes",
+    "frontmatter",
+    "markdown",
+    "knowledge-graph",
+    "knowledge-base",
+    "personal-knowledge-management",
+    "zettelkasten",
+    "second-brain",
+    "pkm",
+    "note-taking",
+    "writing",
+    "minimal",
+    "obsidian",
+    "foam",
+    "logseq",
+    "roam",
+    "theme"
+  ],
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Themes",
+    "Other"
+  ],
+  "scripts": {
+    "validate":        "node ./tests/validate-themes.mjs",
+    "benchmark":       "node ./tests/benchmark-themes.mjs",
+    "audit:hues":      "node ./tests/audit-hues.mjs",
+    "audit:variants":  "node ./tests/audit-variants.mjs",
+    "audit:coverage":  "node ./tests/audit-scope-coverage.mjs",
+    "audit:shell":     "node ./tests/audit-shell.mjs",
+    "quality":         "node ./tests/quality-report.mjs",
+    "simulate":        "node ./tests/simulate-themes.mjs",
+    "test:themes":     "npm run validate && npm run benchmark && npm run audit:hues && npm run audit:variants && npm run audit:coverage && npm run audit:shell && npm run quality",
+    "test:full":       "npm run test:themes && npm run simulate"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Yamlink Night",
+        "uiTheme": "vs-dark",
+        "path": "./themes/yamlink-night.json"
+      },
+      {
+        "label": "Yamlink Ghost",
+        "uiTheme": "vs-dark",
+        "path": "./themes/yamlink-ghost.json"
+      },
+      {
+        "label": "Yamlink Dawn",
+        "uiTheme": "vs",
+        "path": "./themes/yamlink-dawn.json"
+      }
+    ]
+  }
+}

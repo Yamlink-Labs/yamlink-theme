@@ -1,0 +1,5 @@
+INFO  2026-05-18T10:15:00Z theme loaded
+WARN  2026-05-18T10:15:01Z fallback accent applied
+ERROR 2026-05-18T10:15:02Z invalid token color
+ENV   THEME_MODE=dawn
+REGEX ^(?<name>[a-z0-9_-]+)\.(json|ya?ml|toml)$

@@ -1,0 +1,11 @@
+diff --git a/theme.json b/theme.json
+index 1111111..2222222 100644
+--- a/theme.json
++++ b/theme.json
+@@ -1,5 +1,5 @@
+-"background": "#151617"
++"background": "#f2f5f8"
+ "foreground": "#151A1F"
+-"panel": "#1C1D1F"
++"panel": "#D1DAE3"
+ "accent": "#7D2F52"

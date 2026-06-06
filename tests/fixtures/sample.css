@@ -1,0 +1,16 @@
+:root {
+  --mint: #007A65;
+  --lavender: #5A3F99;
+  --pink: #7D2F52;
+  --amber: #75470C;
+}
+
+.theme-card {
+  color: var(--mint);
+  background: linear-gradient(180deg, #f2f5f8, #eef2f6);
+  border: 1px solid #d0d8e0;
+}
+
+.theme-card:hover {
+  border-color: color-mix(in srgb, var(--lavender) 60%, white);
+}

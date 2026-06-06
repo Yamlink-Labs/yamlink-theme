@@ -1,0 +1,14 @@
+name: yamlink
+version: 0.0.1
+enabled: true
+theme:
+  family: dawn
+  accents:
+    mint: "#007A65"
+    lavender: "#5A3F99"
+    pink: "#7D2F52"
+    amber: "#75470C"
+  states:
+    - active
+    - inactive
+    - disabled

@@ -1,0 +1,16 @@
+.gitignore
+.vs/**
+.vscode/**
+.claude/**
+docs/**
+tests/**
+sample/**
+example/**
+.ai/**
+.agents/**
+scripts/**
+backbone.json
+CLAUDE.md
+YAMLINK-THEME-SIMULATION.html
+*.vsix
+node_modules/**

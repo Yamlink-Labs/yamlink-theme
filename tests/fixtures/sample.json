@@ -1,0 +1,21 @@
+{
+  "name": "yamlink",
+  "version": "0.0.1",
+  "enabled": true,
+  "count": 42,
+  "ratio": 0.618,
+  "theme": null,
+  "colors": {
+    "primary": "#007A65",
+    "secondary": "#5A3F99",
+    "accent": "#7D2F52"
+  },
+  "items": [
+    "alpha",
+    "beta",
+    {
+      "nested": "value",
+      "flags": [true, false, null]
+    }
+  ]
+}

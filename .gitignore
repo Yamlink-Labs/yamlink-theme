@@ -1,0 +1,29 @@
+.vs/
+node_modules/
+dist/
+out/
+*.vsix
+.DS_Store
+Thumbs.db
+
+# Local testing and scratch
+.vscode-test/
+tmp/
+temp/
+.vscode/settings.json
+
+# Optional internal AI/process scratch area
+.ai/
+.agents/
+.claude/
+
+# AI / local assistant notes
+CLAUDE.md
+
+# Local simulation / scratch artifacts
+YAMLINK-THEME-SIMULATION.html
+
+# Private reference material / non-public working folders
+example/
+docs/internal/
+scripts/
