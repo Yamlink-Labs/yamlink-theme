@@ -2,7 +2,7 @@
   "name": "yamlink-theme",
   "displayName": "Yamlink Theme Family",
   "description": "VS Code color theme family for Yamlink — dark and light variants built for linked notes, wikilinks, frontmatter, and knowledge-graph workflows. Night, Ghost, and Dawn. Serious syntax highlighting for everyday development too.",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "publisher": "yamlink",
   "author": {
     "name": "Yamlink Labs",

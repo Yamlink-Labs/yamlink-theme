@@ -4,6 +4,12 @@ All notable changes to the Yamlink theme family should be documented in this fil
 
 The format is based on Keep a Changelog and uses a lightweight semantic-versioning mindset suitable for an actively refined theme family.
 
+## [0.0.2] - 2026-06-06
+
+### Fixed
+
+- Color swatches in README now render correctly on the VS Code Marketplace and GitHub (replaced place-hold.it with shields.io)
+
 ## [0.0.1] - 2026-06-05
 
 First public alpha release.
