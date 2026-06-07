@@ -6,15 +6,15 @@
 
 <p align="center">
   <a href="https://marketplace.visualstudio.com/items?itemName=yamlink.yamlink-theme">
-    <img src="https://img.shields.io/visual-studio-marketplace/v/yamlink.yamlink-theme?label=VS%20Marketplace&color=0d0d0d&logo=visual-studio-code&logoColor=white" alt="Marketplace Version" />
+    <img src="https://img.shields.io/visual-studio-marketplace/v/yamlink.yamlink-theme?label=VS%20Marketplace&color=111827&logo=visual-studio-code&logoColor=white" alt="Marketplace Version" />
   </a>
   &nbsp;
   <a href="https://marketplace.visualstudio.com/items?itemName=yamlink.yamlink-theme">
-    <img src="https://img.shields.io/visual-studio-marketplace/i/yamlink.yamlink-theme?color=0d0d0d&label=installs" alt="Installs" />
+    <img src="https://img.shields.io/visual-studio-marketplace/i/yamlink.yamlink-theme?color=111827&label=installs" alt="Installs" />
   </a>
   &nbsp;
   <a href="https://marketplace.visualstudio.com/items?itemName=yamlink.yamlink-theme">
-    <img src="https://img.shields.io/visual-studio-marketplace/r/yamlink.yamlink-theme?color=0d0d0d&label=rating" alt="Rating" />
+    <img src="https://img.shields.io/visual-studio-marketplace/r/yamlink.yamlink-theme?color=111827&label=rating" alt="Rating" />
   </a>
   &nbsp;
   <a href="https://vscode.dev/theme/yamlink.yamlink-theme/Yamlink%20Night">
