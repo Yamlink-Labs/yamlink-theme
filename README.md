@@ -6,15 +6,11 @@
 
 <p align="center">
   <a href="https://marketplace.visualstudio.com/items?itemName=yamlink.yamlink-theme">
-    <img src="https://img.shields.io/visual-studio-marketplace/v/yamlink.yamlink-theme?label=VS%20Marketplace&color=111827&logo=visual-studio-code&logoColor=white" alt="Marketplace Version" />
+    <img src="https://vsmarketplacebadges.dev/version/yamlink.yamlink-theme.svg" alt="Marketplace Version" />
   </a>
   &nbsp;
   <a href="https://marketplace.visualstudio.com/items?itemName=yamlink.yamlink-theme">
-    <img src="https://img.shields.io/visual-studio-marketplace/i/yamlink.yamlink-theme?color=111827&label=installs" alt="Installs" />
-  </a>
-  &nbsp;
-  <a href="https://marketplace.visualstudio.com/items?itemName=yamlink.yamlink-theme">
-    <img src="https://img.shields.io/visual-studio-marketplace/r/yamlink.yamlink-theme?color=111827&label=rating" alt="Rating" />
+    <img src="https://img.shields.io/badge/status-alpha-111827" alt="Status: Alpha" />
   </a>
   &nbsp;
   <a href="https://vscode.dev/theme/yamlink.yamlink-theme/Yamlink%20Night">
