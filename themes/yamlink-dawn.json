@@ -91,16 +91,16 @@
       "foreground": "#5A3F99"
     },
     "yamlink.link": {
-      "foreground": "#007A65"
+      "foreground": "#0A536B"
     },
     "yamlink.schema.key": {
       "foreground": "#C41961"
     },
     "yamlink.tag": {
-      "foreground": "#1E6661"
+      "foreground": "#5A33B0"
     },
     "yamlink.date": {
-      "foreground": "#6F402D"
+      "foreground": "#6C43C8"
     },
     "yamlink.view.block": {
       "foreground": "#75470C",
@@ -1025,6 +1025,21 @@
       }
     },
     {
+      "name": "Markup — Wikilink Brackets",
+      "scope": [
+        "markup.underline.link punctuation.definition.begin.bracket",
+        "markup.underline.link punctuation.definition.end.bracket",
+        "markup.underline.link punctuation.section",
+        "string.other.link punctuation.definition.begin.bracket",
+        "string.other.link punctuation.definition.end.bracket",
+        "constant.other.reference.link.markdown punctuation.definition.begin.bracket",
+        "constant.other.reference.link.markdown punctuation.definition.end.bracket"
+      ],
+      "settings": {
+        "foreground": "#98A2AC"
+      }
+    },
+    {
       "name": "Markup — Link",
       "scope": [
         "string.other.link",
@@ -1033,7 +1048,7 @@
         "string.other.link.description.title.markdown"
       ],
       "settings": {
-        "foreground": "#0F725D"
+        "foreground": "#0D4A42"
       }
     },
     {
@@ -1313,7 +1328,7 @@
         "source.yaml meta.mapping.value"
       ],
       "settings": {
-        "foreground": "#0F725D"
+        "foreground": "#5F6B75"
       }
     },
     {
@@ -1326,7 +1341,7 @@
         "constant.other.date.yaml"
       ],
       "settings": {
-        "foreground": "#94533A"
+        "foreground": "#6C43C8"
       }
     },
     {
@@ -1706,6 +1721,10 @@
     }
   ],
   "colors": {
+    "yamlink.tag.foreground": "#5A33B0",
+    "yamlink.tag.background": "#00000000",
+    "yamlink.tag.border": "#8D74D8",
+    "yamlink.date.foreground": "#6C43C8",
     "foreground": "#1A1F24",
     "descriptionForeground": "#27313A",
     "disabledForeground": "#586471",
@@ -1725,8 +1744,8 @@
     "button.secondaryBackground": "#DEDEDE",
     "button.secondaryForeground": "#4C5560",
     "progressBar.background": "#0F725D",
-    "badge.background": "#624EA322",
-    "badge.foreground": "#1F2328",
+    "badge.background": "#00000000",
+    "badge.foreground": "#5A33B0",
     "input.background": "#F4F4F4",
     "input.foreground": "#1F2328",
     "input.border": "#CDCDCD",
@@ -1751,7 +1770,7 @@
     "activityBar.foreground": "#624EA3",
     "activityBar.inactiveForeground": "#55616E",
     "activityBar.border": "#B5B5B5",
-    "activityBarBadge.background": "#8E3F64",
+    "activityBarBadge.background": "#C41961",
     "activityBarBadge.foreground": "#F7F7F7",
     "activityBarTop.foreground": "#624EA3",
     "activityBarTop.inactiveForeground": "#88919D",

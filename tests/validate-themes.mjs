@@ -25,8 +25,8 @@ const warnings = [];
 function fail(message) { failures.push(message); }
 function warn(message) { warnings.push(message); }
 
-if (themeEntries.length !== 3) {
-  fail(`Expected exactly 3 contributed themes, found ${themeEntries.length}.`);
+if (themeEntries.length < 3) {
+  fail(`Expected at least 3 contributed themes, found ${themeEntries.length}.`);
 }
 
 for (const entry of themeEntries) {

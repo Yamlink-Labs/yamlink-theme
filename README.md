@@ -5,8 +5,16 @@
 <h1 align="center">Yamlink Theme Family</h1>
 
 <p align="center">
+  The official VS Code theme family for <a href="https://github.com/Yamlink-Labs/yamlink"><strong>Yamlink</strong></a>.
+</p>
+
+<p align="center">
+  Built for linked-note workflows, wikilinks, frontmatter-heavy Markdown, structured knowledge work, and everyday coding.
+</p>
+
+<p align="center">
   <a href="https://marketplace.visualstudio.com/items?itemName=yamlink.yamlink-theme">
-    <img src="https://vsmarketplacebadges.dev/version/yamlink.yamlink-theme.svg" alt="Marketplace Version" />
+    <img src="https://img.shields.io/visual-studio-marketplace/v/yamlink.yamlink-theme?color=111111&label=VS%20Marketplace" alt="Marketplace Version" />
   </a>
   &nbsp;
   <a href="https://marketplace.visualstudio.com/items?itemName=yamlink.yamlink-theme">
@@ -22,31 +30,33 @@
   </a>
 </p>
 
-<p align="center">
-  The official VS Code theme family for <a href="https://github.com/Yamlink-Labs/yamlink"><strong>Yamlink</strong></a> — built for linked-note workflows, wikilinks, frontmatter-heavy Markdown, and structured knowledge work. A serious dark and light theme for everyday development too.
-</p>
-
 ---
 
 ## Variants
 
 ### Yamlink Night
 
-The flagship dark variant. Sharp, deep, and focused — vivid semantic accents on a neutral-warm dark substrate. Built for long focus sessions.
+The flagship dark variant. Sharp contrast, warm dark surfaces, and a clear semantic system built for long focus sessions.
 
 ![Yamlink Night](./media/night.png)
 
 ### Yamlink Ghost
 
-*"Content fades. Connections remain."* An ultra-dark skin where prose and general syntax recede to near-gray. Only `[[wikilinks]]` emerge as the single unambiguous bright signal. The tonal system whispers semantic structure rather than announcing it.
+Content fades. Connections remain. Ghost suppresses most syntax and lets entity-level structure carry the page, with `[[wikilinks]]` acting as the primary bright signal.
 
 ![Yamlink Ghost](./media/ghost.png)
 
 ### Yamlink Dawn
 
-The light variant with editorial discipline. Neutral cool grays instead of the usual pastel wash. Ink weight over softness — built for clarity.
+A disciplined light theme for readers and writers who want a clearer, more editorial interface without pastel wash or cold blue surfaces.
 
 ![Yamlink Dawn](./media/dawn.png)
+
+### Yamlink Daywalker
+
+A softer light companion to Ghost. Daywalker keeps the page bright and calm, but still treats links, frontmatter, and Yamlink structure as first-class signals.
+
+![Yamlink Daywalker](./media/daywalker.png)
 
 *Font used in screenshots: [JetBrains Mono](https://www.jetbrains.com/lp/mono/)*
 
@@ -54,51 +64,59 @@ The light variant with editorial discipline. Neutral cool grays instead of the u
 
 ## Built for Yamlink
 
-These themes are the official visual environment for **[Yamlink](https://github.com/Yamlink-Labs/yamlink)** — the VS Code linked-note extension built around wikilinks, structured frontmatter, and knowledge-graph workflows.
+These themes are designed around how **[Yamlink](https://github.com/Yamlink-Labs/yamlink)** actually works:
 
-Yamlink surfaces that every theme variant is explicitly designed around:
-
-| Yamlink surface | What the theme does |
+| Yamlink surface | Theme intent |
 |---|---|
-| `[[wikilinks]]` and backlinks | Treated as first-class elements — distinct color, not plain punctuation |
-| Frontmatter keys (`id:`, `type:`, `date:`, `tags:`) | Each key field gets a dedicated semantic color tied to its role |
-| `!view` query blocks | Visually separated from prose — amber logic hue, bold weight |
-| Note identity fields (`id:`) | Styled to communicate permanence — lavender identity hue |
-| `#tags` | Chip-style decoration with background fill and tonal color |
-| Date fields and `@shortcuts` | Orange/tonal hue — distinct from strings and identifiers |
+| `[[wikilinks]]` and backlinks | Treated as navigation anchors, not passive punctuation |
+| Frontmatter keys and values | Separated by semantic role so structure reads quickly |
+| `id`, `type`, `date`, `tags`, status fields | Given stable visual meaning across the family |
+| `!view` blocks and queries | Styled as their own layer, distinct from prose |
+| Tags and chips | Tuned as Yamlink-owned UI elements, not generic Markdown noise |
+| Structured Markdown notes | Optimized for real note-taking, dashboards, reports, and linked knowledge graphs |
 
-The theme family was designed in parallel with Yamlink's feature development. Token color decisions are not incidental — they are tied to how Yamlink actually reads, parses, and decorates your notes.
-
-**These themes make the most of what Yamlink does. If you write in Yamlink, this is the visual system built around it.**
-
-The themes also hold up for TypeScript, Python, Rust, Go, JSON, YAML, CSS, Markdown, diff, and terminal work. Yamlink integration is additive, not a constraint.
+The family is not just “good for Markdown.” It is specifically tuned to make Yamlink notes easier to parse, scan, and navigate.
 
 ---
 
-## Color System
+## Palette Philosophy
 
-The family shares a fixed semantic hue grammar. Each hue has a locked meaning across all three variants — only lightness and saturation shift between Night, Ghost, and Dawn.
+The family uses a stable semantic grammar, but each theme applies it differently.
 
-| Hue | Semantic role | Night | Dawn |
-|---|---|---|---|
-| **Mint** | Connection — wikilinks, strings, backlinks, linked entities | `#C5FFBF` | `#007A65` |
-| **Pink** | Structure — YAML/frontmatter keys, schema markers, metadata labels | `#FF429F` | `#C41961` |
-| **Lavender** | Identity — types, classes, functions, note IDs, declarations | `#C49BF0` | `#5A3F99` |
-| **Amber** | Logic — keywords, `!view` blocks, control flow, query execution | `#E7A85A` | `#75470C` |
+### Night
 
-### Ghost — Tonal Palette
+- High-contrast dark
+- Stronger semantic accents
+- Best when you want the full palette active
 
-Ghost does not use saturated hues. Instead, every semantic role gets a **tonal blend: 20% Night source hue + 80% body gray `#7a7a7a`**. The result is a palette that whispers structure rather than announcing it.
+### Ghost
 
-| Role | Token | Color |
-|---|---|---|
-| Wikilinks / backlinks | `yamlink.link` | ![f5f7fa](https://img.shields.io/badge/-%23f5f7fa-f5f7fa) `#f5f7fa` (near-white — the single bright signal) |
-| Frontmatter / YAML keys | `yamlink.schema.key` | ![956F81](https://img.shields.io/badge/-%23956F81-956F81) `#956F81` (Pink tonal) |
-| Identity / types / functions | `yamlink.id` | ![898192](https://img.shields.io/badge/-%23898192-898192) `#898192` (Lavender tonal) |
-| Keywords / `!view` blocks | `yamlink.view.block` | ![908374](https://img.shields.io/badge/-%23908374-908374) `#908374` (Amber tonal) |
-| CSS props / inline code / tags | `yamlink.tag` | ![748B88](https://img.shields.io/badge/-%23748B88-748B88) `#748B88` (Teal tonal) |
-| Date fields | `yamlink.date` | ![957B74](https://img.shields.io/badge/-%23957B74-957B74) `#957B74` (Orange tonal) |
-| Body text / prose | — | ![7a7a7a](https://img.shields.io/badge/-%237a7a7a-7a7a7a) `#7a7a7a` |
+- Ultra-dark and tonal
+- Most syntax recedes
+- Connections and entity structure stay visible
+
+### Dawn
+
+- Crisp light reading theme
+- More active semantic separation than Ghost
+- Built for frontmatter-heavy workflows in bright environments
+
+### Daywalker
+
+- Soft light “reverse Ghost”
+- Warmer paper-like surfaces
+- Strong wikilinks, quieter prose, calmer structure
+
+### Yamlink semantic roles
+
+| Role | Intent |
+|---|---|
+| Links / wikilinks | Connection, navigation, entity traversal |
+| Schema keys | Structure and note grammar |
+| IDs / identity | Stable note identity and canonical fields |
+| Dates | Temporal signal, distinct from plain values |
+| Tags | Lightweight Yamlink-owned labels |
+| Queries / `!view` | Logic, commands, and data views |
 
 ---
 
@@ -106,38 +124,46 @@ Ghost does not use saturated hues. Instead, every semantic role gets a **tonal b
 
 ### From the VS Code Marketplace
 
-1. Open VS Code
-2. Open the Extensions panel (`Ctrl+Shift+X` / `Cmd+Shift+X`)
-3. Search **Yamlink**
-4. Click **Install**
-5. Open `Preferences: Color Theme` (`Ctrl+K Ctrl+T`)
-6. Select `Yamlink Night`, `Yamlink Ghost`, or `Yamlink Dawn`
+1. Open VS Code.
+2. Open Extensions (`Ctrl+Shift+X` / `Cmd+Shift+X`).
+3. Search for `Yamlink Theme Family`.
+4. Install.
+5. Open `Preferences: Color Theme`.
+6. Select `Yamlink Night`, `Yamlink Ghost`, `Yamlink Dawn`, or `Yamlink Daywalker`.
 
-### Preview Without Installing
+### Preview without installing
 
-[![Preview in vscode.dev](https://img.shields.io/badge/preview%20in-vscode.dev-blue)](https://vscode.dev/theme/yamlink.yamlink-theme/Yamlink%20Night)
+[Preview in vscode.dev](https://vscode.dev/theme/yamlink.yamlink-theme/Yamlink%20Night)
 
 ---
 
 ## Release Status
 
-`0.0.1` is a public alpha. The family is broad enough to use seriously today. Visual decisions continue to be refined against real Yamlink workflows.
+`0.0.1` is a public alpha.
 
-See [CHANGELOG.md](./CHANGELOG.md) for full release history.
+The family is usable now, but still actively evolving through real Yamlink workflows, visual QA, and theme-system refinement.
+
+See [CHANGELOG.md](./CHANGELOG.md) for release history and current work.
 
 ---
 
 ## Get Yamlink
 
-The Yamlink theme family is built for the **Yamlink** VS Code extension.
-
-- [Install Yamlink on the VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=yamlink.yamlink)
+- [Install Yamlink from the VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=yamlink.yamlink)
 - [Yamlink on GitHub](https://github.com/Yamlink-Labs/yamlink)
+
+If you use Yamlink heavily, this theme family is the visual environment built around that workflow.
+
+---
+
+## Follow
+
+Stay updated on theme releases and Yamlink development: [@yamlinklabs on X](https://x.com/yamlinklabs)
 
 ---
 
 ## License
 
-MIT — see [LICENSE](./LICENSE).
+MIT. See [LICENSE](./LICENSE).
 
 The Yamlink name and Yamlink Labs branding are part of the broader Yamlink product ecosystem.

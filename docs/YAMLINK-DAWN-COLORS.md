@@ -2,6 +2,8 @@
 
 **Mood:** Crisp, neutral, analytical. The light variant with editorial discipline — neutral grays instead of sugary creams. Ink weight over pastel softness.
 
+**Current Dawn direction:** stronger role separation in Yamlink-heavy Markdown. Wikilinks should read darker than frontmatter values, tags should not disappear into generic support hues, and dates need a firmer accent than the earlier warm-brown treatment.
+
 This document is the single source of truth for every color in Yamlink Dawn. Values here govern the theme JSON, test expectations, and any future tooling.
 
 ---
@@ -12,7 +14,7 @@ The core grammar. Hue meanings are identical to Night and Ghost — only lightne
 
 | Role | Name | Hex | Semantic meaning |
 |---|---|---|---|
-| Connection | `mint` | `#007A65` | Links, strings, backlinks, living data, positive/connected states |
+| Connection | `mint` | `#007A65` | Base connection family for strings, backlinks, living data, and positive/connected states |
 | Structure / Schema | `pink` | `#C41961` | Object keys, frontmatter keys, schema markers, structural emphasis |
 | Identity / Definition | `lavender` | `#5A3F99` | Types, classes, function names, note IDs, declarations |
 | Logic / Flow | `amber` | `#75470C` | Heading 1, `!view` blocks, query keywords, warnings, find match |
@@ -21,13 +23,15 @@ The core grammar. Hue meanings are identical to Night and Ghost — only lightne
 
 - Strings (all languages)
 - JSON values
-- YAML / frontmatter values
-- Markdown links and wikilinks (`yamlink.link`, `yamlink.graph.edge`)
+- YAML / frontmatter values, using the inkier Dawn value mint `#2B7268`
+- Graph edges (`yamlink.graph.edge`)
 - Diff inserted text
 - Terminal ANSI Green
 - Git added / untracked
 - Diff editor inserted backgrounds (low opacity)
 - Debug: string values
+
+**Dawn note:** wikilinks should not share the same value as frontmatter content. Dawn keeps connection semantics in the mint family, but gives wikilinks a deeper inked value `#003A30` so links remain structurally distinct inside note-heavy Markdown.
 
 ### Pink — Structure / Schema (`#C41961`)
 
@@ -82,7 +86,7 @@ Support the 4-hue core. Must never overpower it.
 | Role | Name | Hex |
 |---|---|---|
 | Support / Navigation / UI focus | `teal` | `#1E6661` |
-| Warm accent / Date / Heading 6 | `orange` | `#6F402D` |
+| Warm accent / Heading 6 | `orange` | `#6F402D` |
 
 ### Teal — Support and Navigation (`#1E6661`)
 
@@ -93,7 +97,6 @@ Support the 4-hue core. Must never overpower it.
 - YAML anchors / aliases
 - Shell builtins
 - Rust macros, C/C++ preprocessor
-- `yamlink.tag` semantic token
 - Editor cursor, active tab border, progress bar
 - Editor info/hint squiggles and overview ruler
 - Autocomplete widget highlight, hover widget highlight
@@ -101,11 +104,22 @@ Support the 4-hue core. Must never overpower it.
 - Testing: run action, passed icon
 - Radio / settings: active state
 
+### Lavender Accent Roles
+
+Dawn now uses a tighter lavender family for Yamlink identity-adjacent surfaces that were getting lost in teal:
+
+- `yamlink.tag` semantic token: `#563AA8`
+- Yamlink tag chrome / pills: border `#8A70DF`
+- `yamlink.date` semantic token: `#6F49C4`
+
+This keeps tags and dates visibly separate from frontmatter values while still feeling native to the Dawn palette.
+
 ### Orange — Warm Accent (`#6F402D`)
 
 Used sparingly:
-- `yamlink.date` semantic token
 - Markdown heading 6
+
+Orange remains available as a warm editorial accent, but it is no longer the preferred Dawn date color because it did not contrast strongly enough against the light neutral substrate.
 
 ---
 

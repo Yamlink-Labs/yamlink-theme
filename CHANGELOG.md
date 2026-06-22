@@ -1,8 +1,28 @@
 # Changelog
 
-All notable changes to the Yamlink theme family should be documented in this file.
+All notable changes to the Yamlink Theme Family are documented here.
 
-The format is based on Keep a Changelog and uses a lightweight semantic-versioning mindset suitable for an actively refined theme family.
+The format is inspired by Keep a Changelog, with a lightweight semantic-versioning approach that fits an actively evolving theme family.
+
+## [0.0.2] - 2026-06-22
+
+### Added
+
+- `Yamlink Daywalker`, a reverse-Ghost light variant: near-black ink on a pale mineral surface, with wikilinks as the single hardest anchor — the light-side counterpart to Ghost's near-white link pop.
+
+### Fixed
+
+- `Yamlink Daywalker`: corrected three Ghost-inherited dark panel values that would have rendered as near-black surfaces in a light environment — inline chat background/border/region highlight, test peek border and header, and SCM graph hover label.
+
+### Changed
+
+- `Yamlink Daywalker`: replaced inherited dark workbench leftovers with a coherent light surface ladder across quick input, command palette, hover cards, notifications, menus, peek views, widgets, and search-related surfaces.
+- `Yamlink Daywalker`: retuned search and find styling toward border-led emphasis instead of heavy fill so matches remain visible without breaking the calmer reading experience.
+- `Yamlink Daywalker`: strengthened wikilinks so they read as navigation anchors rather than generic inline text.
+- `Yamlink Daywalker`: separated frontmatter roles more clearly, with darker wikilinks, quieter plain values, and a distinct date lane.
+- `Yamlink Daywalker`: retuned badge and activity badge styling so status signals feel branded and coherent with the Daywalker palette.
+- Gallery banner updated to `#111111` to align with the theme family's near-black brand tone.
+
 
 ## [0.0.1] - 2026-06-05
 
@@ -10,18 +30,14 @@ First public alpha release.
 
 ### Added
 
-- `Yamlink Night` — flagship dark variant. Vivid 4-hue semantic system on a neutral-warm dark substrate.
-- `Yamlink Ghost` — tonal dark variant. "Content fades. Connections remain." Token colors are 20% Night source + 80% body gray — same semantic DNA as Night, whispered instead of spoken. `[[wikilinks]]` break the tonal system intentionally: near-white `#f5f7fa` is the single bright signal. Replaces the earlier Dusk concept.
-- `Yamlink Dawn` — light variant with editorial discipline. Neutral cool grays, no pastel wash.
-- Semantic hue grammar locked across all variants: Mint = connection, Pink = structure, Lavender = identity, Amber = logic.
-- Yamlink-specific semantic token support: `yamlink.link`, `yamlink.id`, `yamlink.tag`, `yamlink.date`, `yamlink.schema.key`, `yamlink.view.block`, `yamlink.query.keyword`, `yamlink.query.operator`, `yamlink.graph.edge`.
-- Full workbench coverage: 472 color keys per variant, 16 ANSI terminal colors, 9 git decoration states.
-- WCAG 4.5:1 contrast compliance across all critical surfaces.
-- Internal quality harness: validation, benchmark, hue audit, variant parity audit, shell coherence audit, quality report.
+- `Yamlink Night`, the flagship dark variant with a stronger semantic palette on warm dark surfaces.
+- `Yamlink Ghost`, an ultra-dark tonal variant where most syntax recedes and links/connections stay primary.
+- `Yamlink Dawn`, the light editorial variant built for frontmatter-heavy Markdown and linked-note workflows.
+- Yamlink-specific semantic token support for linked-note structure, including `yamlink.link`, `yamlink.id`, `yamlink.tag`, `yamlink.date`, `yamlink.schema.key`, `yamlink.view.block`, `yamlink.query.keyword`, `yamlink.query.operator`, and `yamlink.graph.edge`.
+- Broad VS Code workbench coverage, terminal colors, git decoration coverage, and test scripts for validation and audit workflows.
 
 ### Notes
 
-- `0.0.1` is a public alpha. The family is broad enough to use seriously today. Visual decisions continue to be refined against real Yamlink workflows.
-- Ghost's tonal palette is a strict derivation of Night — same hue family per role, blended 20% Night + 80% body gray. The axiom is: toned-down Night, not a separate palette.
-- The intent of this release is to establish the product, repo structure, review standards, packaging boundaries, and testing discipline for future refinement.
-- Expect meaningful visual, semantic, and documentation changes across future `0.0.x` releases.
+- `0.0.1` is a public alpha intended for real workflow testing, not a frozen visual system.
+- The main goal of the first public release is to establish the family, packaging, testing discipline, and Yamlink-first visual direction.
+- Expect visual refinement, documentation updates, and semantic retuning across future `0.0.x` releases.

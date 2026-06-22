@@ -1711,6 +1711,10 @@
     }
   ],
   "colors": {
+    "yamlink.tag.foreground": "#E7DDF8",
+    "yamlink.tag.background": "#C49BF026",
+    "yamlink.tag.border": "#C49BF05E",
+    "yamlink.date.foreground": "#E2C6FF",
     "foreground": "#9EA3AA",
     "descriptionForeground": "#666B72",
     "disabledForeground": "#666B72",
