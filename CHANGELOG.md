@@ -4,6 +4,12 @@ All notable changes to the Yamlink Theme Family are documented here.
 
 The format is inspired by Keep a Changelog, with a lightweight semantic-versioning approach that fits an actively evolving theme family.
 
+## [0.0.3] - 2026-06-23
+
+### Fixed
+
+- Republished to resolve Marketplace packaging issue where 0.0.2 contents were not correctly served.
+
 ## [0.0.2] - 2026-06-22
 
 ### Added
