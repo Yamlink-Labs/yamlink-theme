@@ -14,7 +14,7 @@
 
 <p align="center">
   <a href="https://marketplace.visualstudio.com/items?itemName=yamlink.yamlink-theme">
-    <img src="https://img.shields.io/visual-studio-marketplace/v/yamlink.yamlink-theme?color=111111&label=VS%20Marketplace" alt="Marketplace Version" />
+    <img src="https://img.shields.io/badge/VS%20Marketplace-v0.0.3-111111" alt="Marketplace Version" />
   </a>
   &nbsp;
   <a href="https://marketplace.visualstudio.com/items?itemName=yamlink.yamlink-theme">
@@ -54,7 +54,7 @@ A disciplined light theme for readers and writers who want a clearer, more edito
 
 ### Yamlink Daywalker
 
-A softer light companion to Ghost. Daywalker keeps the page bright and calm, but still treats links, frontmatter, and Yamlink structure as first-class signals.
+The reverse Ghost. Near-black ink on a pale mineral surface, with wikilinks as the single hardest anchor. Everything else recedes so connections lead.
 
 ![Yamlink Daywalker](./media/daywalker.png)
 
@@ -139,7 +139,7 @@ The family uses a stable semantic grammar, but each theme applies it differently
 
 ## Release Status
 
-`0.0.1` is a public alpha.
+`0.0.3` is a public alpha.
 
 The family is usable now, but still actively evolving through real Yamlink workflows, visual QA, and theme-system refinement.
 
